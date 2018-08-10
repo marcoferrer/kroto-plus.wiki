@@ -1,7 +1,7 @@
 * [Configuration](#)
 * [Generators](#)
   * [Proto Message Builders](#)
-  * [Stub RPC Overloads & Exts](#)
+  * [Stub RPC Overloads](#)
     * [Using Coroutines](#)
   * [Mock Services](#)
   * [Extendable Messages](#)
