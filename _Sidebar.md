@@ -5,9 +5,8 @@
     * [Using Coroutines](#)
   * [Mock Services](#)
   * [Extendable Messages](#)
-  * [Custom Code Generation Scripts](#)
+  * [Custom Code Generation](#)
     * [Configuration](#)
-    * [Insertions via Protoc Java](#)
+    * [Insertions](#)
     * [Custom Generator](#)
-      * [Context and Schema Types](#)
 
